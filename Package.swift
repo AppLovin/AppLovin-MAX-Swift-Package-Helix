@@ -22,7 +22,7 @@ let package = Package(
             dependencies: [
                 .target(name: "AppLovinMediationHelixAdapter"),
                 .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
-                .product(name: "VoodooADN", package: "ios-sdk-swiftpackage"),
+                .product(name: "VoodooAdn", package: "ios-sdk-swiftpackage"),
             ],
             path: "Sources"
         ),
