@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", from: "13.0.0"),
-        .package(url: "https://github.com/VoodooADN/ios-sdk-swiftpackage.git", exact: "4.30.2")
+        .package(url: "https://github.com/VoodooADN/ios-sdk-swiftpackage.git", exact: "4.31.0")
     ],
     targets: [
         .target(
@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationHelixAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/helix-adapter/AppLovinMediationHelixAdapter-4.30.2.0.zip",
-            checksum: "8027f5a95cd5567bb1b3cb418df9fdae734a562daed650e97c624f3b9d68c157"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/helix-adapter/AppLovinMediationHelixAdapter-4.31.0.0.zip",
+            checksum: "7fe8451943d0f63771e970a17285ca1fe0477a66dd9ed1428a307d07b7fd3df7"
         )
     ]
 )
