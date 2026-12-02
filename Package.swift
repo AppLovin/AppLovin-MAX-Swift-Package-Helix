@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationHelixAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/helix-adapter/AppLovinMediationHelixAdapter-4.31.0.0.zip",
-            checksum: "7fe8451943d0f63771e970a17285ca1fe0477a66dd9ed1428a307d07b7fd3df7"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/helix-adapter/AppLovinMediationHelixAdapter-4.31.0.1.zip",
+            checksum: "5a3f58e4e38456caa0092f46d3fba4cffc908c6dd8d9e8b4c857ae92bb16f4c4"
         )
     ]
 )
